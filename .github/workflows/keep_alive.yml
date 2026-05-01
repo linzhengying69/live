@@ -11,3 +11,5 @@ jobs:
     steps:
       - name: Ping n8n signin page
         run: curl -I https://lzy-69-n8n-free.hf.space/signin
+      - name: Ping alist page
+        run: curl -I https://lzy-69-666.hf.space      
